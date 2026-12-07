@@ -1,0 +1,4 @@
+commit: 5374ae414ca5842d2fe0fbcfd2064c005778f8bc
+data:   dff4b9e57b3a6bf197b116d095c3e34c7f07a8d52db9b242299a512e30209f5c  data/penguins_split.csv
+image:  andy0211112/penguin_predict@sha256:2ad881c8b54344a89051b3a6f44eb1cc3c8f21d2eb16ede15522155c9c955557
+local:  Python 3.12.3, Linux 6.18.58.1-microsoft-standard-WSL2
