@@ -1,4 +1,4 @@
-"""CLI script for the penguin_predict package. This will be called on the command line"""
+"""Command-line interface for the penguin_predict package."""
 
 import click
 
