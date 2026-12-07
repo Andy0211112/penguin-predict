@@ -33,3 +33,19 @@ def test_predict_rejects_bad_csv():
     )
     assert response.status_code == 422
     assert "Missing required column" in response.json()["detail"]
+
+
+def test_predict_with_custom_target():
+    csv = (
+        b"id,split,label,x1,x2\n"
+        b"1,train,a,0.1,1.0\n2,train,a,0.2,1.1\n"
+        b"3,train,b,5.0,9.0\n4,train,b,5.2,9.1\n"
+        b"5,test,a,0.15,1.05\n"
+    )
+    response = client.post(
+        "/predict",
+        files={"file": ("other.csv", csv, "text/csv")},
+        data={"target": "label"},
+    )
+    assert response.status_code == 200
+    assert response.json()["n_test"] == 1
