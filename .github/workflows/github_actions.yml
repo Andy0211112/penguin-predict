@@ -66,75 +66,34 @@ jobs:
 
   release:
     needs: [test-pytest, test-formatting-linting]
-    if: false  # AWS release disabled
+    # Only run for tags like v0.1.0, after both test jobs pass
+    if: startsWith(github.ref, 'refs/tags/v')
     runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@v4
-      with:
-        fetch-depth: 0
-        # configure ssh key with github for use in 'publish release' step
-        ssh-key: ${{ secrets.GITHUB_BOT_SSH_KEY }}
-        lfs: true
 
-    - name: Set up Python
-      uses: actions/setup-python@v5
-      with:
-        python-version: '3.12'
-        cache: 'pip'
-
-    - name: Configure AWS credentials
-      uses: aws-actions/configure-aws-credentials@v1
-      with:
-        role-to-assume: arn:aws:iam::123456789012:role/github-oidc-role
-        role-session-name: githubactionssession
-        role-duration-seconds: 1200
-        aws-region: 'us-east-1'
-
-    - name: login to aws codeartifact (read only)
-      run: make code-artifact-read-access
-
-    - name: Setup dependencies for doing a release
-      run: pip install .[release]
-
-    - name: Configure Git Bot user
+    - name: Check that the tag matches the package version
+      id: version
       run: |
-        git config --global user.email "github-bot@example.com"
-        git config --global user.name "GitHub Bot"
+        VERSION=$(grep -oP '__version__ = "\K[^"]+' src/penguin_predict/__init__.py)
+        echo "tag=${GITHUB_REF_NAME} package=v${VERSION}"
+        test "v${VERSION}" = "${GITHUB_REF_NAME}"
+        echo "version=${VERSION}" >> "$GITHUB_OUTPUT"
 
-    - name: login to aws codeartifact (write)
-      run: aws codeartifact login --tool twine --repository python-packages --domain code-artifacts --domain-owner 123456789012 --region us-east-1
-
-    - name: publish release
-      run: |
-        if semantic-release print-version --next 2>&1 | grep -q "No release will be made."; then
-          echo "No semantic commit messages found, forcing minor version update"
-          semantic-release publish --minor -v DEBUG -D branch=main
-        else
-          echo "Founnd semantic commit message, generating new major/minor/patch version using this"
-          semantic-release publish -v DEBUG -D branch=main
-        fi
-
+    - name: Log in to Docker Hub
+      uses: docker/login-action@v3
+      with:
+        username: ${{ secrets.DOCKERHUB_USERNAME }}
+        password: ${{ secrets.DOCKERHUB_TOKEN }}
 
     - name: Set up Docker Buildx
-      id: buildx
       uses: docker/setup-buildx-action@v3
+
+    - name: Build and push the Release image
+      uses: docker/build-push-action@v6
       with:
-        buildkitd-flags: --debug
-
-    - name: Login in to AWS ECR
-      run: make docker-login
-
-    - name: Expose GH cache URLs & token
-      uses: crazy-max/ghaction-github-runtime@v3
-
-    - name: Docker build
-      run: |
-        make docker-build
-
-    - name: Run the integration test on the built image
-      run: make docker-test
-
-    - name: Push docker image to AWS ECR
-      run: make docker-push
-
+        context: .
+        push: true
+        platforms: linux/amd64
+        tags: ${{ secrets.DOCKERHUB_USERNAME }}/penguin_predict:${{ steps.version.outputs.version }}
