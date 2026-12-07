@@ -1,0 +1,626 @@
+{
+  "n_train": 239,
+  "n_test": 103,
+  "n_correct": 102,
+  "accuracy": 0.9902912621359223,
+  "predictions": [
+    {
+      "id": 2,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 3,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 7,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 15,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 21,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 22,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 38,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 42,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 47,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 49,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 51,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 53,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 55,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 58,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 59,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 60,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 62,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 64,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 72,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 73,
+      "actual": "Adelie",
+      "predicted": "Chinstrap",
+      "correct": false
+    },
+    {
+      "id": 75,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 80,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 88,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 89,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 91,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 92,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 93,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 100,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 101,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 103,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 104,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 107,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 108,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 116,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 117,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 119,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 120,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 122,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 130,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 131,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 132,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 142,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 146,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 149,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 151,
+      "actual": "Adelie",
+      "predicted": "Adelie",
+      "correct": true
+    },
+    {
+      "id": 153,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 154,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 162,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 167,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 168,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 170,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 171,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 175,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 183,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 187,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 189,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 195,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 204,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 206,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 207,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 210,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 218,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 219,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 220,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 221,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 222,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 224,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 226,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 231,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 237,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 241,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 243,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 244,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 246,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 248,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 249,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 251,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 257,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 268,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 269,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 270,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 274,
+      "actual": "Gentoo",
+      "predicted": "Gentoo",
+      "correct": true
+    },
+    {
+      "id": 276,
+      "actual": "Chinstrap",
+      "predicted": "Chinstrap",
+      "correct": true
+    },
+    {
+      "id": 280,
+      "actual": "Chinstrap",
+      "predicted": "Chinstrap",
+      "correct": true
+    },
+    {
+      "id": 281,
+      "actual": "Chinstrap",
+      "predicted": "Chinstrap",
+      "correct": true
+    },
+    {
+      "id": 287,
+      "actual": "Chinstrap",
+      "predicted": "Chinstrap",
+      "correct": true
+    },
+    {
+      "id": 289,
+      "actual": "Chinstrap",
+      "predicted": "Chinstrap",
+      "correct": true
+    },
+    {
+      "id": 296,
+      "actual": "Chinstrap",
+      "predicted": "Chinstrap",
+      "correct": true
+    },
+    {
+      "id": 297,
+      "actual": "Chinstrap",
+      "predicted": "Chinstrap",
+      "correct": true
+    },
+    {
+      "id": 302,
+      "actual": "Chinstrap",
+      "predicted": "Chinstrap",
+      "correct": true
+    },
+    {
+      "id": 303,
+      "actual": "Chinstrap",
+      "predicted": "Chinstrap",
+      "correct": true
+    },
+    {
+      "id": 306,
+      "actual": "Chinstrap",
+      "predicted": "Chinstrap",
+      "correct": true
+    },
+    {
+      "id": 310,
+      "actual": "Chinstrap",
+      "predicted": "Chinstrap",
+      "correct": true
+    },
+    {
+      "id": 316,
+      "actual": "Chinstrap",
+      "predicted": "Chinstrap",
+      "correct": true
+    },
+    {
+      "id": 317,
+      "actual": "Chinstrap",
+      "predicted": "Chinstrap",
+      "correct": true
+    },
+    {
+      "id": 318,
+      "actual": "Chinstrap",
+      "predicted": "Chinstrap",
+      "correct": true
+    },
+    {
+      "id": 319,
+      "actual": "Chinstrap",
+      "predicted": "Chinstrap",
+      "correct": true
+    },
+    {
+      "id": 323,
+      "actual": "Chinstrap",
+      "predicted": "Chinstrap",
+      "correct": true
+    },
+    {
+      "id": 325,
+      "actual": "Chinstrap",
+      "predicted": "Chinstrap",
+      "correct": true
+    },
+    {
+      "id": 327,
+      "actual": "Chinstrap",
+      "predicted": "Chinstrap",
+      "correct": true
+    },
+    {
+      "id": 331,
+      "actual": "Chinstrap",
+      "predicted": "Chinstrap",
+      "correct": true
+    },
+    {
+      "id": 333,
+      "actual": "Chinstrap",
+      "predicted": "Chinstrap",
+      "correct": true
+    },
+    {
+      "id": 334,
+      "actual": "Chinstrap",
+      "predicted": "Chinstrap",
+      "correct": true
+    }
+  ]
+}
