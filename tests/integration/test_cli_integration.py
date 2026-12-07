@@ -26,3 +26,14 @@ def test_cli_rejects_missing_column(tmp_path):
     result = CliRunner().invoke(penguin_predict_cli, ["--input", str(bad)])
     assert result.exit_code != 0
     assert "Missing required column" in result.output
+
+
+IRIS = Path(__file__).resolve().parents[2] / "data" / "iris_split.csv"
+
+
+def test_cli_on_iris():
+    result = CliRunner().invoke(penguin_predict_cli, ["--input", str(IRIS)])
+    assert result.exit_code == 0, result.output
+    output = json.loads(result.output)
+    assert output["n_train"] == 105
+    assert output["n_test"] == 45
