@@ -1,0 +1,20 @@
+backend-1  | INFO:     127.0.0.1:45244 - "GET /health HTTP/1.1" 200 OK
+backend-1  | INFO:     172.18.0.1:34438 - "GET /doc HTTP/1.1" 404 Not Found
+backend-1  | INFO:     127.0.0.1:43072 - "GET /health HTTP/1.1" 200 OK
+backend-1  | INFO:     127.0.0.1:43074 - "GET /health HTTP/1.1" 200 OK
+backend-1  | INFO:     172.18.0.1:40930 - "GET /docs HTTP/1.1" 200 OK
+backend-1  | INFO:     172.18.0.1:40930 - "GET /openapi.json HTTP/1.1" 200 OK
+backend-1  | INFO:     127.0.0.1:37426 - "GET /health HTTP/1.1" 200 OK
+backend-1  | INFO:     127.0.0.1:37440 - "GET /health HTTP/1.1" 200 OK
+backend-1  | INFO:     127.0.0.1:58844 - "GET /health HTTP/1.1" 200 OK
+backend-1  | INFO:     172.18.0.1:40938 - "POST /predict HTTP/1.1" 200 OK
+backend-1  | INFO:     127.0.0.1:58848 - "GET /health HTTP/1.1" 200 OK
+backend-1  | INFO:     127.0.0.1:51820 - "GET /health HTTP/1.1" 200 OK
+backend-1  | INFO:     127.0.0.1:51836 - "GET /health HTTP/1.1" 200 OK
+backend-1  | INFO:     127.0.0.1:51204 - "GET /health HTTP/1.1" 200 OK
+backend-1  | INFO:     127.0.0.1:50960 - "GET /health HTTP/1.1" 200 OK
+backend-1  | INFO:     127.0.0.1:50970 - "GET /health HTTP/1.1" 200 OK
+backend-1  | INFO:     127.0.0.1:53260 - "GET /health HTTP/1.1" 200 OK
+backend-1  | INFO:     172.18.0.3:38996 - "POST /predict HTTP/1.1" 200 OK
+backend-1  | INFO:     127.0.0.1:53276 - "GET /health HTTP/1.1" 200 OK
+backend-1  | INFO:     127.0.0.1:37394 - "GET /health HTTP/1.1" 200 OK
