@@ -1,4 +1,0 @@
-backend-1  | INFO:     172.18.0.3:43718 - "POST /predict HTTP/1.1" 422 Unprocessable Entity
-backend-1  | INFO:     172.18.0.1:53788 - "POST /predict HTTP/1.1" 422 Unprocessable Entity
-backend-1  | INFO:     172.18.0.1:45796 - "POST /predict HTTP/1.1" 200 OK
-backend-1  | INFO:     172.18.0.3:53186 - "POST /predict HTTP/1.1" 200 OK
