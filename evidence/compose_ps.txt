@@ -1,3 +1,3 @@
-NAME                   IMAGE                COMMAND                  SERVICE    CREATED              STATUS                        PORTS
-rehearsal-backend-1    rehearsal-backend    "uvicorn penguin_pre…"   backend    About a minute ago   Up About a minute (healthy)   127.0.0.1:8000->8000/tcp
-rehearsal-frontend-1   rehearsal-frontend   "python -m streamlit…"   frontend   About a minute ago   Up About a minute             127.0.0.1:8501->8501/tcp
+NAME                         IMAGE                      COMMAND                  SERVICE    CREATED          STATUS                    PORTS
+penguin-predict-backend-1    penguin-predict-backend    "uvicorn penguin_pre…"   backend    12 seconds ago   Up 11 seconds (healthy)   127.0.0.1:8000->8000/tcp
+penguin-predict-frontend-1   penguin-predict-frontend   "python -m streamlit…"   frontend   12 seconds ago   Up Less than a second     127.0.0.1:8501->8501/tcp

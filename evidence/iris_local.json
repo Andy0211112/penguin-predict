@@ -1,0 +1,278 @@
+{
+  "n_train": 105,
+  "n_test": 45,
+  "n_correct": 42,
+  "accuracy": 0.9333333333333333,
+  "predictions": [
+    {
+      "id": 3,
+      "actual": "setosa",
+      "predicted": "setosa",
+      "correct": true
+    },
+    {
+      "id": 8,
+      "actual": "setosa",
+      "predicted": "setosa",
+      "correct": true
+    },
+    {
+      "id": 11,
+      "actual": "setosa",
+      "predicted": "setosa",
+      "correct": true
+    },
+    {
+      "id": 15,
+      "actual": "setosa",
+      "predicted": "setosa",
+      "correct": true
+    },
+    {
+      "id": 19,
+      "actual": "setosa",
+      "predicted": "setosa",
+      "correct": true
+    },
+    {
+      "id": 21,
+      "actual": "setosa",
+      "predicted": "setosa",
+      "correct": true
+    },
+    {
+      "id": 23,
+      "actual": "setosa",
+      "predicted": "setosa",
+      "correct": true
+    },
+    {
+      "id": 24,
+      "actual": "setosa",
+      "predicted": "setosa",
+      "correct": true
+    },
+    {
+      "id": 29,
+      "actual": "setosa",
+      "predicted": "setosa",
+      "correct": true
+    },
+    {
+      "id": 36,
+      "actual": "setosa",
+      "predicted": "setosa",
+      "correct": true
+    },
+    {
+      "id": 39,
+      "actual": "setosa",
+      "predicted": "setosa",
+      "correct": true
+    },
+    {
+      "id": 41,
+      "actual": "setosa",
+      "predicted": "setosa",
+      "correct": true
+    },
+    {
+      "id": 43,
+      "actual": "setosa",
+      "predicted": "setosa",
+      "correct": true
+    },
+    {
+      "id": 44,
+      "actual": "setosa",
+      "predicted": "setosa",
+      "correct": true
+    },
+    {
+      "id": 50,
+      "actual": "setosa",
+      "predicted": "setosa",
+      "correct": true
+    },
+    {
+      "id": 52,
+      "actual": "versicolor",
+      "predicted": "versicolor",
+      "correct": true
+    },
+    {
+      "id": 54,
+      "actual": "versicolor",
+      "predicted": "versicolor",
+      "correct": true
+    },
+    {
+      "id": 56,
+      "actual": "versicolor",
+      "predicted": "versicolor",
+      "correct": true
+    },
+    {
+      "id": 57,
+      "actual": "versicolor",
+      "predicted": "versicolor",
+      "correct": true
+    },
+    {
+      "id": 58,
+      "actual": "versicolor",
+      "predicted": "versicolor",
+      "correct": true
+    },
+    {
+      "id": 59,
+      "actual": "versicolor",
+      "predicted": "versicolor",
+      "correct": true
+    },
+    {
+      "id": 64,
+      "actual": "versicolor",
+      "predicted": "versicolor",
+      "correct": true
+    },
+    {
+      "id": 67,
+      "actual": "versicolor",
+      "predicted": "versicolor",
+      "correct": true
+    },
+    {
+      "id": 70,
+      "actual": "versicolor",
+      "predicted": "versicolor",
+      "correct": true
+    },
+    {
+      "id": 76,
+      "actual": "versicolor",
+      "predicted": "versicolor",
+      "correct": true
+    },
+    {
+      "id": 78,
+      "actual": "versicolor",
+      "predicted": "virginica",
+      "correct": false
+    },
+    {
+      "id": 85,
+      "actual": "versicolor",
+      "predicted": "versicolor",
+      "correct": true
+    },
+    {
+      "id": 86,
+      "actual": "versicolor",
+      "predicted": "versicolor",
+      "correct": true
+    },
+    {
+      "id": 94,
+      "actual": "versicolor",
+      "predicted": "versicolor",
+      "correct": true
+    },
+    {
+      "id": 98,
+      "actual": "versicolor",
+      "predicted": "versicolor",
+      "correct": true
+    },
+    {
+      "id": 105,
+      "actual": "virginica",
+      "predicted": "virginica",
+      "correct": true
+    },
+    {
+      "id": 107,
+      "actual": "virginica",
+      "predicted": "versicolor",
+      "correct": false
+    },
+    {
+      "id": 108,
+      "actual": "virginica",
+      "predicted": "virginica",
+      "correct": true
+    },
+    {
+      "id": 109,
+      "actual": "virginica",
+      "predicted": "virginica",
+      "correct": true
+    },
+    {
+      "id": 112,
+      "actual": "virginica",
+      "predicted": "virginica",
+      "correct": true
+    },
+    {
+      "id": 117,
+      "actual": "virginica",
+      "predicted": "virginica",
+      "correct": true
+    },
+    {
+      "id": 128,
+      "actual": "virginica",
+      "predicted": "virginica",
+      "correct": true
+    },
+    {
+      "id": 133,
+      "actual": "virginica",
+      "predicted": "virginica",
+      "correct": true
+    },
+    {
+      "id": 134,
+      "actual": "virginica",
+      "predicted": "versicolor",
+      "correct": false
+    },
+    {
+      "id": 135,
+      "actual": "virginica",
+      "predicted": "virginica",
+      "correct": true
+    },
+    {
+      "id": 139,
+      "actual": "virginica",
+      "predicted": "virginica",
+      "correct": true
+    },
+    {
+      "id": 141,
+      "actual": "virginica",
+      "predicted": "virginica",
+      "correct": true
+    },
+    {
+      "id": 142,
+      "actual": "virginica",
+      "predicted": "virginica",
+      "correct": true
+    },
+    {
+      "id": 148,
+      "actual": "virginica",
+      "predicted": "virginica",
+      "correct": true
+    },
+    {
+      "id": 149,
+      "actual": "virginica",
+      "predicted": "virginica",
+      "correct": true
+    }
+  ]
+}
