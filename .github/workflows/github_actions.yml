@@ -66,7 +66,7 @@ jobs:
 
   release:
     needs: [test-pytest, test-formatting-linting]
-    if: ${{ github.ref == 'refs/heads/main' }}
+    if: false  # AWS release disabled
     runs-on: ubuntu-latest
 
     steps:
