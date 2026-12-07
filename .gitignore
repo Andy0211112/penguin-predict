@@ -7,4 +7,5 @@ __pycache__/
 build/
 tmp/
 venv/
-.venv/.env
+.venv/
+.env

@@ -1,20 +1,17 @@
-FROM python:3.10-slim
+FROM python:3.12-slim
 
-# Set the working directory
 WORKDIR /usr/app
 
-# Copy and install requirements.txt file first as these are not likely to change
+# Install pinned dependencies (CPU-only torch), then download the TabICL
+# checkpoint at build time so the container does not need the internet later
 COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
+RUN pip install --no-cache-dir -r requirements.txt \
+    && python -c "from tabicl import TabICLClassifier; X=[[i, i % 3] for i in range(20)]; y=[i % 2 for i in range(20)]; TabICLClassifier(checkpoint_version='tabicl-classifier-v2-20260212.ckpt', device='cpu').fit(X, y)"
 
-# Copy remaining files needed for installing the package
 COPY setup.cfg pyproject.toml ./
 RUN mkdir src
 COPY src src/
 
-# Install the package
 RUN pip install --no-cache-dir .
 
-# Configure the command to run when running the container
-# See https://docs.docker.com/engine/reference/builder/#entrypoint
 ENTRYPOINT [ "penguin_predict" ]
