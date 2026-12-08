@@ -12,7 +12,7 @@ services:
       retries: 12
 
   frontend:
-    build: https://github.com/Andy0211112/penguin-frontend.git#v1.0.0
+    build: https://github.com/Andy0211112/penguin-frontend.git#v1.1.0
     environment:
       BACKEND_URL: http://backend:8000
     ports:
