@@ -6,7 +6,7 @@ It also works on other datasets, for example Iris. The package runs as a
 command-line tool, as an API, and in Docker.
 
 - Member: Yuan-Hong Lin (GitHub: [Andy0211112](https://github.com/Andy0211112))
-- Frontend repo: https://github.com/Andy0211112/penguin-frontend (tag `v1.0.0`)
+- Frontend repo: https://github.com/Andy0211112/penguin-frontend (tag `v1.1.0`)
 - Docker Hub Release: https://hub.docker.com/r/andy0211112/penguin_predict (tags `0.1.0`, `0.2.0`)
 
 ## Use case
